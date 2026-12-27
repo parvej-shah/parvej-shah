@@ -1,41 +1,34 @@
 # Parvej Shah
 
-**Software Engineer & AI Systems Developer**  
-I build production systems around: **AI • Voice • Automation • Full-stack infrastructure**
+Software engineer and founder of [Minions.AI](https://www.getminions.ai) in Dhaka, Bangladesh. I build Bangla voice agents that make the first call, qualify leads and hand conversations over to sales teams.
 
-🎓 **Currently**: Software Engineering at University of Dhaka | Developer at CoderVai  
-🌐 **Portfolio & Case Studies**: [parvejshah.com](https://parvejshah.com)  
-📫 **Contact**: [parvejshahlabib007@gmail.com](mailto:parvejshahlabib007@gmail.com) · [LinkedIn](https://www.linkedin.com/in/parvej-shah) · [X / Twitter](https://twitter.com/parvejshah)
+[Portfolio](https://parvejshah.com) · [LinkedIn](https://www.linkedin.com/in/parvejshah/) · [Email](mailto:parvejshahlabib007@gmail.com) · [X](https://twitter.com/parvejshah)
 
----
+## What happens after the agent says “confirmed”?
 
-## 🛠️ Featured Work & Production Systems
+If a caller asks for Saturday at 3, the agent has to check availability, write the booking and read it back from the calendar before it can promise the slot. I use the language model to understand the request and the workflow to verify the result.
 
-| System | Architecture / Stack | Production Highlight |
-|---|---|---|
-| **01. [Minions.AI](https://parvejshah.com/projects/minions-ai)** | Next.js, Retell AI (WebRTC), n8n, EspoCRM | Cut average call length from ~3m40s to ~2m18s with a 5-minute in-memory availability cache, turning a 1,272ms cold calendar lookup into a <50ms cache hit. |
-| **02. [GenMorphics AI](https://parvejshah.com/projects/genmorphics-ai)** | Next.js 15, Turbopack, Supabase RLS, OAuth 2.0 | Enterprise workforce dashboard with multi-tier RBAC and short-lived signed asset tokens. |
-| **03. [MathPro Academy](https://parvejshah.com/projects/mathpro-academy)** | Next.js RSC, KaTeX SSR, PostgreSQL, Express.js | Server-side KaTeX rendering (0 layout shift) & SSLCommerz payment webhook fulfillment. |
-| **04. [SellerVai](https://parvejshah.com/projects/sellervai)** | FastAPI, LangChain, PostgreSQL (pgvector), Meta APIs | AI sales agent platform with in-process message debouncing and RAG-based automated order fulfillment. |
-| **05. [Badhan Blood Network](https://parvejshah.com/projects/badhan-blood-network)** | Next.js, React, Prisma ORM, Workbox | AI-assisted Telegram donor parsing with a 3-tier fallback chain (Gemini → fixed-format → regex) and blood-group indexed eligibility search. |
-| **06. [CPRBD DU](https://parvejshah.com/projects/cprbd-du)** | Next.js, Radix UI, PostgreSQL, SSLCommerz | Public academic credential verification engine for University of Dhaka with instant QR validation. |
+[How I handle booking confirmation](https://www.linkedin.com/feed/update/urn:li:activity:7507076448105619457/) · [Hear Priya introduce herself in Bangla](https://www.linkedin.com/feed/update/urn:li:activity:7542484352031711232/)
 
----
+### Bangla voice AI in production
 
-## 📚 Engineering Case Studies
+For one distributor in Bangladesh, our agents connected **3,348 outbound calls** between 29 October and 26 December 2026. In **2,679** of those calls, the person who answered spoke at least once.
 
-* 🎙️ [Voice AI Latency Optimization: What a 1,272ms Calendar Check Taught Us](https://parvejshah.com/blog/architecting-sub-18s-voice-ai-pipelines)
-* 🛡️ [AI Content Pipeline Safety: The Claims Gate That Stops Fabricated Customer Results](https://parvejshah.com/blog/deterministic-multi-agent-systems-production)
-* 💳 [What SSLCommerz Actually Gives You for Webhook Security (It's Not a Signature)](https://parvejshah.com/blog/defensive-webhook-engineering-payment-gateways)
-* 📐 [Rendering Math Formulas When Your Content Has Two Different Pasts](https://parvejshah.com/blog/rendering-katex-formulas-nextjs-server-components)
-* 🧩 [Self-Healing Chrome Extension: Building a DOM Injector That Fights Back](https://parvejshah.com/blog/building-manifest-v3-ai-chrome-extensions)
-* 📲 [AI-Assisted Data Entry: Teaching an LLM to Parse Telegram Donor Messages](https://parvejshah.com/blog/offline-first-pwa-emergency-volunteer-networks)
+The median delay between the caller finishing and the agent starting to speak fell from **2.24 seconds** in the first three days to **0.80 seconds** in the final eight days of that period.
 
----
+## Selected public projects
 
-## 🧰 Core Engineering Stack
+| Project | What you can explore |
+| --- | --- |
+| [Khamar Prohori](https://github.com/parvej-shah/khamar-prohori) | How YOLO and optical flow track flock activity in poultry sheds. |
+| [QueueStorm Investigator](https://github.com/parvej-shah/sust-hackathon-2026) | A hackathon project that helps support teams investigate digital finance tickets. |
+| [Badhan Blood Network](https://github.com/parvej-shah/blood-update-badhan) | A donor directory for volunteers at the University of Dhaka’s Amar Ekushey Hall. |
+| [Image compression in C++](https://github.com/parvej-shah/SPL_1_Vision_SVD_Image_Compression_Using_SVD_and_DCT_etc) | Grayscale image compression using SVD, DCT and Huffman coding. |
 
-* **Frontend**: Next.js (App Router, RSC), React 19, TypeScript, Tailwind CSS.
-* **Backend**: Node.js, Express, FastAPI, LangChain, n8n, WebRTC Telephony.
-* **Databases**: PostgreSQL, Prisma ORM, Supabase (RLS, Auth), MongoDB.
-* **Infrastructure**: Vercel Edge, Cloudflare (DNS, R2 Storage, Workers), Docker.
+## Engineering notes
+
+- [Why a calendar lookup can slow down a voice agent](https://parvejshah.com/blog/architecting-sub-18s-voice-ai-pipelines)
+- [Parsing blood donor messages from Telegram](https://parvejshah.com/blog/offline-first-pwa-emergency-volunteer-networks)
+- [Rendering math in Next.js with KaTeX](https://parvejshah.com/blog/rendering-katex-formulas-nextjs-server-components)
+
+I study software engineering at the University of Dhaka. Most of my work uses TypeScript, Python, Next.js, FastAPI and PostgreSQL.
