@@ -1,8 +1,8 @@
 # Parvej Shah
 
-Software engineer and founder of [Minions.AI](https://www.getminions.ai) in Dhaka, Bangladesh. I build Bangla voice agents that make the first call, qualify leads and hand conversations over to sales teams.
+Founder of [Minions.AI](https://www.getminions.ai) in Dhaka, Bangladesh. Bangla AI voice agents that give businesses more time to be human — they make the first call, qualify leads and hand conversations over to sales teams.
 
-[Portfolio](https://parvejshah.com) · [LinkedIn](https://www.linkedin.com/in/parvejshah/) · [Email](mailto:parvejshahlabib007@gmail.com) · [X](https://twitter.com/parvejshah)
+[Portfolio](https://parvejshah.com) · [LinkedIn](https://www.linkedin.com/in/parvejshah/) · [Email](mailto:hello@getminions.ai) · [X](https://twitter.com/parvejshah)
 
 ## What happens after the agent says “confirmed”?
 
@@ -31,4 +31,4 @@ The median delay between the caller finishing and the agent starting to speak fe
 - [Parsing blood donor messages from Telegram](https://parvejshah.com/blog/offline-first-pwa-emergency-volunteer-networks)
 - [Rendering math in Next.js with KaTeX](https://parvejshah.com/blog/rendering-katex-formulas-nextjs-server-components)
 
-I study software engineering at the University of Dhaka. Most of my work uses TypeScript, Python, Next.js, FastAPI and PostgreSQL.
+I study at the University of Dhaka. Most of my work uses TypeScript, Python, Next.js, FastAPI and PostgreSQL.
